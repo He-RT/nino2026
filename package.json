@@ -9,7 +9,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "update-data": "uv run --with-requirements scripts/requirements.txt python3 scripts/update_oisst.py",
-    "backfill-data": "uv run --with-requirements scripts/requirements.txt python3 scripts/update_oisst.py --backfill"
+    "backfill-data": "uv run --with-requirements scripts/requirements.txt python3 scripts/update_oisst.py --backfill",
+    "deploy:cf": "npm run build && npx --yes wrangler@4 deploy",
+    "preview:cf": "npm run build && npx --yes wrangler@4 dev"
   },
   "devDependencies": {
     "vite": "^6.0.0"
